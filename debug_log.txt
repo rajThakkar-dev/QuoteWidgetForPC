@@ -1,0 +1,494 @@
+
+--- check at 2026-06-27 15:05:57.976405 ---
+my_hwnd=330606 should_show=False
+hwnd=265496 class='TkTopLevel' title='tk'
+hwnd=853672 class='CabinetWClass' title='QuoteWidget and 1 more tab - File Explorer'
+hwnd=1247292 class='Chrome_WidgetWin_1' title='Daily motivational quote widget - Claude - Google Chrome'
+hwnd=2492896 class='CASCADIA_HOSTING_WINDOW_CLASS' title='C:\\Windows\\System32\\cmd.exe'
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:05:58.698376 ---
+my_hwnd=330606 should_show=False
+hwnd=853672 class='CabinetWClass' title='QuoteWidget and 1 more tab - File Explorer'
+hwnd=1247292 class='Chrome_WidgetWin_1' title='Daily motivational quote widget - Claude - Google Chrome'
+hwnd=2492896 class='CASCADIA_HOSTING_WINDOW_CLASS' title='C:\\Windows\\System32\\cmd.exe'
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:05:59.408077 ---
+my_hwnd=330606 should_show=False
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:06:00.116930 ---
+my_hwnd=330606 should_show=False
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:06:00.822303 ---
+my_hwnd=330606 should_show=False
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:06:01.528227 ---
+my_hwnd=330606 should_show=False
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:06:02.231679 ---
+my_hwnd=330606 should_show=False
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:06:02.947380 ---
+my_hwnd=330606 should_show=False
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:06:03.654185 ---
+my_hwnd=330606 should_show=False
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:06:04.361173 ---
+my_hwnd=330606 should_show=False
+hwnd=2492896 class='CASCADIA_HOSTING_WINDOW_CLASS' title='C:\\Windows\\System32\\cmd.exe'
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:06:05.067126 ---
+my_hwnd=330606 should_show=False
+hwnd=2492896 class='CASCADIA_HOSTING_WINDOW_CLASS' title='C:\\Windows\\System32\\cmd.exe'
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:06:05.771187 ---
+my_hwnd=330606 should_show=False
+hwnd=2492896 class='CASCADIA_HOSTING_WINDOW_CLASS' title='C:\\Windows\\System32\\cmd.exe'
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:06:06.473797 ---
+my_hwnd=330606 should_show=False
+hwnd=2492896 class='CASCADIA_HOSTING_WINDOW_CLASS' title='C:\\Windows\\System32\\cmd.exe'
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:06:07.190117 ---
+my_hwnd=330606 should_show=False
+hwnd=2492896 class='CASCADIA_HOSTING_WINDOW_CLASS' title='C:\\Windows\\System32\\cmd.exe'
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:06:07.907625 ---
+my_hwnd=330606 should_show=False
+hwnd=2492896 class='CASCADIA_HOSTING_WINDOW_CLASS' title='C:\\Windows\\System32\\cmd.exe'
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:06:08.610084 ---
+my_hwnd=330606 should_show=False
+hwnd=2492896 class='CASCADIA_HOSTING_WINDOW_CLASS' title='C:\\Windows\\System32\\cmd.exe'
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:06:09.319682 ---
+my_hwnd=330606 should_show=False
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:06:10.024722 ---
+my_hwnd=330606 should_show=False
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:06:10.735325 ---
+my_hwnd=330606 should_show=False
+hwnd=853672 class='CabinetWClass' title='QuoteWidget and 1 more tab - File Explorer'
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:06:11.438670 ---
+my_hwnd=330606 should_show=False
+hwnd=853672 class='CabinetWClass' title='QuoteWidget and 1 more tab - File Explorer'
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:06:12.144629 ---
+my_hwnd=330606 should_show=False
+hwnd=1313170 class='#32770' title='Open File - Security Warning'
+hwnd=853672 class='CabinetWClass' title='QuoteWidget and 1 more tab - File Explorer'
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:06:12.851601 ---
+my_hwnd=330606 should_show=False
+hwnd=853672 class='CabinetWClass' title='QuoteWidget and 1 more tab - File Explorer'
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:06:13.567011 ---
+my_hwnd=330606 should_show=False
+hwnd=853672 class='CabinetWClass' title='QuoteWidget and 1 more tab - File Explorer'
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:06:14.276076 ---
+my_hwnd=330606 should_show=False
+hwnd=853672 class='CabinetWClass' title='QuoteWidget and 1 more tab - File Explorer'
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:06:14.984883 ---
+my_hwnd=330606 should_show=False
+hwnd=788798 class='TkTopLevel' title='tk'
+hwnd=853672 class='CabinetWClass' title='QuoteWidget and 1 more tab - File Explorer'
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:06:15.139224 ---
+my_hwnd=395830 should_show=False
+hwnd=788798 class='TkTopLevel' title='tk'
+hwnd=853672 class='CabinetWClass' title='QuoteWidget and 1 more tab - File Explorer'
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:06:15.700740 ---
+my_hwnd=330606 should_show=False
+hwnd=853672 class='CabinetWClass' title='QuoteWidget and 1 more tab - File Explorer'
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:06:15.869017 ---
+my_hwnd=395830 should_show=False
+hwnd=853672 class='CabinetWClass' title='QuoteWidget and 1 more tab - File Explorer'
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:06:16.417364 ---
+my_hwnd=330606 should_show=False
+hwnd=853672 class='CabinetWClass' title='QuoteWidget and 1 more tab - File Explorer'
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:06:16.573842 ---
+my_hwnd=395830 should_show=False
+hwnd=853672 class='CabinetWClass' title='QuoteWidget and 1 more tab - File Explorer'
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:06:17.120083 ---
+my_hwnd=330606 should_show=False
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:06:17.276657 ---
+my_hwnd=395830 should_show=False
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:06:17.984548 ---
+my_hwnd=395830 should_show=False
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:06:18.688576 ---
+my_hwnd=395830 should_show=False
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:06:19.394832 ---
+my_hwnd=395830 should_show=False
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:06:20.102074 ---
+my_hwnd=395830 should_show=False
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:06:20.816089 ---
+my_hwnd=395830 should_show=False
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:06:21.524980 ---
+my_hwnd=395830 should_show=False
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:06:22.228629 ---
+my_hwnd=395830 should_show=False
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:06:22.935214 ---
+my_hwnd=395830 should_show=False
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:06:23.642944 ---
+my_hwnd=395830 should_show=False
+hwnd=1247292 class='Chrome_WidgetWin_1' title='Daily motivational quote widget - Claude - Google Chrome'
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:06:24.356193 ---
+my_hwnd=395830 should_show=False
+hwnd=1247292 class='Chrome_WidgetWin_1' title='Daily motivational quote widget - Claude - Google Chrome'
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:06:25.066638 ---
+my_hwnd=395830 should_show=False
+hwnd=1247292 class='Chrome_WidgetWin_1' title='Daily motivational quote widget - Claude - Google Chrome'
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:06:25.779627 ---
+my_hwnd=395830 should_show=False
+hwnd=1247292 class='Chrome_WidgetWin_1' title='Daily motivational quote widget - Claude - Google Chrome'
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:06:26.487857 ---
+my_hwnd=395830 should_show=False
+hwnd=1247292 class='Chrome_WidgetWin_1' title='Daily motivational quote widget - Claude - Google Chrome'
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:06:27.195753 ---
+my_hwnd=395830 should_show=False
+hwnd=1247292 class='Chrome_WidgetWin_1' title='Daily motivational quote widget - Claude - Google Chrome'
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:06:27.904073 ---
+my_hwnd=395830 should_show=False
+hwnd=1247292 class='Chrome_WidgetWin_1' title='Daily motivational quote widget - Claude - Google Chrome'
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:06:28.616908 ---
+my_hwnd=395830 should_show=False
+hwnd=1247292 class='Chrome_WidgetWin_1' title='Daily motivational quote widget - Claude - Google Chrome'
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:06:29.323705 ---
+my_hwnd=395830 should_show=False
+hwnd=1247292 class='Chrome_WidgetWin_1' title='New chat - Claude - Google Chrome'
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:06:30.032308 ---
+my_hwnd=395830 should_show=False
+hwnd=1247292 class='Chrome_WidgetWin_1' title='New chat - Claude - Google Chrome'
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:06:30.740335 ---
+my_hwnd=395830 should_show=False
+hwnd=460356 class='XamlExplorerHostIslandWindow' title='Task Switching'
+hwnd=1247292 class='Chrome_WidgetWin_1' title='New chat - Claude - Google Chrome'
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:06:31.448275 ---
+my_hwnd=395830 should_show=False
+hwnd=460356 class='XamlExplorerHostIslandWindow' title='Task Switching'
+hwnd=1247292 class='Chrome_WidgetWin_1' title='New chat - Claude - Google Chrome'
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:06:32.159343 ---
+my_hwnd=395830 should_show=False
+hwnd=460356 class='XamlExplorerHostIslandWindow' title='Task Switching'
+hwnd=1247292 class='Chrome_WidgetWin_1' title='New chat - Claude - Google Chrome'
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:06:32.870032 ---
+my_hwnd=395830 should_show=False
+hwnd=853672 class='CabinetWClass' title='QuoteWidget and 1 more tab - File Explorer'
+hwnd=1247292 class='Chrome_WidgetWin_1' title='New chat - Claude - Google Chrome'
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:06:33.573471 ---
+my_hwnd=395830 should_show=False
+hwnd=853672 class='CabinetWClass' title='QuoteWidget and 1 more tab - File Explorer'
+hwnd=1247292 class='Chrome_WidgetWin_1' title='New chat - Claude - Google Chrome'
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:06:34.278870 ---
+my_hwnd=395830 should_show=False
+hwnd=853672 class='CabinetWClass' title='raj and 1 more tab - File Explorer'
+hwnd=1247292 class='Chrome_WidgetWin_1' title='New chat - Claude - Google Chrome'
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:51:03.376743 ---
+my_hwnd=855100 should_show=False
+hwnd=2165824 class='TkTopLevel' title='tk'
+hwnd=853672 class='CabinetWClass' title='QuoteWidget - File Explorer'
+hwnd=30082410 class='Chrome_WidgetWin_1' title='talentSearchController.js - API - Visual Studio Code'
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:51:04.116611 ---
+my_hwnd=855100 should_show=False
+hwnd=853672 class='CabinetWClass' title='QuoteWidget - File Explorer'
+hwnd=30082410 class='Chrome_WidgetWin_1' title='talentSearchController.js - API - Visual Studio Code'
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:51:04.834090 ---
+my_hwnd=855100 should_show=False
+hwnd=853672 class='CabinetWClass' title='QuoteWidget - File Explorer'
+hwnd=30082410 class='Chrome_WidgetWin_1' title='talentSearchController.js - API - Visual Studio Code'
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:51:05.550242 ---
+my_hwnd=855100 should_show=False
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:51:06.259481 ---
+my_hwnd=855100 should_show=False
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:51:06.973641 ---
+my_hwnd=855100 should_show=False
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:51:07.691633 ---
+my_hwnd=855100 should_show=False
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:51:08.408943 ---
+my_hwnd=855100 should_show=False
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:51:09.117716 ---
+my_hwnd=855100 should_show=False
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:51:09.823721 ---
+my_hwnd=855100 should_show=False
+hwnd=1247292 class='Chrome_WidgetWin_1' title='Quote widget desktop visibility control - Claude - Google Chrome'
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:51:10.532933 ---
+my_hwnd=855100 should_show=False
+hwnd=1247292 class='Chrome_WidgetWin_1' title='Quote widget desktop visibility control - Claude - Google Chrome'
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:51:11.244809 ---
+my_hwnd=855100 should_show=False
+hwnd=1247292 class='Chrome_WidgetWin_1' title='Quote widget desktop visibility control - Claude - Google Chrome'
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:51:11.955862 ---
+my_hwnd=855100 should_show=False
+hwnd=1247292 class='Chrome_WidgetWin_1' title='Quote widget desktop visibility control - Claude - Google Chrome'
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:51:12.658511 ---
+my_hwnd=855100 should_show=False
+hwnd=1247292 class='Chrome_WidgetWin_1' title='Quote widget desktop visibility control - Claude - Google Chrome'
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:51:13.367635 ---
+my_hwnd=855100 should_show=False
+hwnd=1247292 class='Chrome_WidgetWin_1' title='Quote widget desktop visibility control - Claude - Google Chrome'
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:51:14.079003 ---
+my_hwnd=855100 should_show=False
+hwnd=1247292 class='Chrome_WidgetWin_1' title='Quote widget desktop visibility control - Claude - Google Chrome'
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:51:14.788496 ---
+my_hwnd=855100 should_show=False
+hwnd=1247292 class='Chrome_WidgetWin_1' title='Quote widget desktop visibility control - Claude - Google Chrome'
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:51:15.502211 ---
+my_hwnd=855100 should_show=False
+hwnd=1247292 class='Chrome_WidgetWin_1' title='Quote widget desktop visibility control - Claude - Google Chrome'
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:51:16.206934 ---
+my_hwnd=855100 should_show=False
+hwnd=1247292 class='Chrome_WidgetWin_1' title='Quote widget desktop visibility control - Claude - Google Chrome'
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:51:16.914279 ---
+my_hwnd=855100 should_show=False
+hwnd=1247292 class='Chrome_WidgetWin_1' title='Quote widget desktop visibility control - Claude - Google Chrome'
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:51:17.618306 ---
+my_hwnd=855100 should_show=False
+hwnd=1247292 class='Chrome_WidgetWin_1' title='Quote widget desktop visibility control - Claude - Google Chrome'
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:51:18.322988 ---
+my_hwnd=855100 should_show=False
+hwnd=1247292 class='Chrome_WidgetWin_1' title='Quote widget desktop visibility control - Claude - Google Chrome'
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:51:19.040708 ---
+my_hwnd=855100 should_show=False
+hwnd=1247292 class='Chrome_WidgetWin_1' title='Quote widget desktop visibility control - Claude - Google Chrome'
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:51:19.748657 ---
+my_hwnd=855100 should_show=False
+hwnd=1247292 class='Chrome_WidgetWin_1' title='Quote widget desktop visibility control - Claude - Google Chrome'
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:51:20.453480 ---
+my_hwnd=855100 should_show=False
+hwnd=1247292 class='Chrome_WidgetWin_1' title='Quote widget desktop visibility control - Claude - Google Chrome'
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:51:21.157981 ---
+my_hwnd=855100 should_show=False
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:51:21.867363 ---
+my_hwnd=855100 should_show=False
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
+
+--- check at 2026-06-27 15:51:22.571742 ---
+my_hwnd=855100 should_show=False
+hwnd=131928 class='ApplicationFrameWindow' title='Settings'
+hwnd=131914 class='CEF-OSC-WIDGET' title='NVIDIA GeForce Overlay'
